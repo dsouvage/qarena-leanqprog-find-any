@@ -1,0 +1,204 @@
+{
+  "archive_url": "https://qarena.ai/proofs/leanqprog/fa-m1-k1/find-any-dsouvage.zip",
+  "archive": {
+    "sha256": "3ab917b990d021ebca5d96a3dd9d5575a646f54742d90a45dccccb67acb488f0",
+    "bytes": 106057
+  },
+  "instances": [
+    {
+      "instance": "leanqprog/fa-m1-k1",
+      "title": "Find-Any in Lean, 121 cases",
+      "result": "0.818310 relative rounds",
+      "url": "https://qarena.ai/b/leanqprog/leaderboard?i=fa-m1-k1",
+      "proof": "https://qarena.ai/proofs/leanqprog/fa-m1-k1/find-any-dsouvage.zip",
+      "date": "2026-12-30",
+      "method": "Lean 4.35.0 (Mathlib + Physlib; unified 121-cell family score theorem)"
+    }
+  ],
+  "files": {
+    "Amortize.lean": {
+      "bytes": 3836,
+      "sha256": "600bf5d5aa610e6e000b7cd9fd76ff58270560cff7c09e337c213e6a23efcb32"
+    },
+    "Average.lean": {
+      "bytes": 3344,
+      "sha256": "6440f7e4d71b08c6d9b85e6d3d74193dd8edfc06fd0282daf420797b3da9e4a6"
+    },
+    "Bridge.lean": {
+      "bytes": 3960,
+      "sha256": "6dc8269f31ab754cf04ce26a2ec70a14155ac271ac98edfcac34a7c58a107a3a"
+    },
+    "Certified.lean": {
+      "bytes": 3719,
+      "sha256": "947f77e7c757747d0712fd4bd20baf7cb2c68672d5bc21b3520b69aed58fc666"
+    },
+    "Frontier.lean": {
+      "bytes": 4190,
+      "sha256": "f36753531a902042c0b4c0db82ed6f38e54933552bc7d353b1b7370f8fab2042"
+    },
+    "Large.lean": {
+      "bytes": 2968,
+      "sha256": "71ad011c2e4ea543f7a24ca6c52b50baf196fe9067ef1154f81da868e60ef61a"
+    },
+    "Potential.lean": {
+      "bytes": 4087,
+      "sha256": "e4398fd6cfd3949872de9f92492843053ef7990dbd5add135b9f0eb5d841775d"
+    },
+    "README.md": {
+      "bytes": 9559,
+      "sha256": "6a621f99b22cb918fda5ed6e1541e8a671dcd1cbb42cd7377e33e00fc92f9559"
+    },
+    "SHA256SUMS.txt": {
+      "bytes": 4050,
+      "sha256": "5e3adb4b0aca09b5d173af3421e458dfc22a9da098751158ed1c27ccf244e847"
+    },
+    "Score.lean": {
+      "bytes": 3908,
+      "sha256": "820b35ba11ff45db0c442556f019a2ce710aac69e294ea3270959f6092de2cf8"
+    },
+    "Track2Grover/Any/Defs.lean": {
+      "bytes": 9778,
+      "sha256": "d550cdcdd3ea6be9b07ee31494708a30464190798637db7afdb87818c36cafe4"
+    },
+    "Track2Grover/Any/OddParityBridge.lean": {
+      "bytes": 40008,
+      "sha256": "d4dde3f622f4f94ac384deb49c9942eab6e9ee9593749b027bbdf9bd1519d916"
+    },
+    "Track2Grover/CoupledActions.lean": {
+      "bytes": 5243,
+      "sha256": "fbf1010ab288e6cd57200a416491efc75c8772afced7e04dce09ee102f5c99e3"
+    },
+    "Track2Grover/CoupledHistory.lean": {
+      "bytes": 7747,
+      "sha256": "ab7eac69a2361ab5b8fac5d08d5fa28b1ecfee91574525d3b27e73c63cf05078"
+    },
+    "Track2Grover/CoupledLabels.lean": {
+      "bytes": 4718,
+      "sha256": "026ea15e58af8d625472bf45ed4dffd727b00a0ceac170e1ececa36cd8b6830c"
+    },
+    "Track2Grover/CoupledLimit.lean": {
+      "bytes": 10093,
+      "sha256": "5901580df1cbfef34f848cdd50a68b49874538278e1c18a12990dc898f41155f"
+    },
+    "Track2Grover/CoupledOracle.lean": {
+      "bytes": 3234,
+      "sha256": "9916c543704dc1fb4dc4818356a6be2e72d6f1ad2e8e263b948d9cf1b941ce81"
+    },
+    "Track2Grover/CoupledPathBridge.lean": {
+      "bytes": 6769,
+      "sha256": "38b1085cee847ee8b9638897bf86cb45ce21e1063c76f232e923008c0cf6cb62"
+    },
+    "Track2Grover/DenseFindAny.lean": {
+      "bytes": 5216,
+      "sha256": "9ecee0b3edb8f19128c7760c1cdeaaf21bc26ca13a164f63b2601c3d3a45cb52"
+    },
+    "Track2Grover/FiniteReduction.lean": {
+      "bytes": 10135,
+      "sha256": "441dc54f97e451452b2f9a76efcbdb41c22837cbf940b3317d5b6936cb13faa2"
+    },
+    "Track2Grover/FirstQuery.lean": {
+      "bytes": 5256,
+      "sha256": "acd48bb2ed04324d6df3fdc86ec0ccd2e696bdb14922c7b4654574378fec4c08"
+    },
+    "Track2Grover/LICENSE": {
+      "bytes": 11560,
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+    },
+    "Track2Grover/LowerAccounts.lean": {
+      "bytes": 8792,
+      "sha256": "1597ccbce50d96d146ba7660c2186328d5bf0cb894bcb3bea2a69feb7ceff0a8"
+    },
+    "Track2Grover/LowerAnalysis.lean": {
+      "bytes": 4019,
+      "sha256": "ea7922a63cf714d2f4b7b3ee8a669693a532d0389d64bb17cecb188e5440af74"
+    },
+    "Track2Grover/LowerBorn.lean": {
+      "bytes": 5551,
+      "sha256": "1b0db666953157f1eebf1494d20634b7a2f79c188f9dcd0607c729e0b82cbd3f"
+    },
+    "Track2Grover/LowerOutputAverage.lean": {
+      "bytes": 2762,
+      "sha256": "c3ad5553c957b6e646793d06cf3645cea820ea6e353b56f4117f9232beaeddb9"
+    },
+    "Track2Grover/LowerPath.lean": {
+      "bytes": 3885,
+      "sha256": "e86054398a4e41847ad928231aee2bda49e3d7d160f67b5ff9e909c166ffda16"
+    },
+    "Track2Grover/LowerPathEffects.lean": {
+      "bytes": 5180,
+      "sha256": "1f4d977eb1533e486994fdd9c0612cb86d8ed1ceb70bed3574eac3e2059b51d9"
+    },
+    "Track2Grover/LowerPotential.lean": {
+      "bytes": 7381,
+      "sha256": "9676b8cc7eaf6ea22fa3065303a081efc070dc040b370ee5f7afa692d97e30d2"
+    },
+    "Track2Grover/LowerQueryCost.lean": {
+      "bytes": 2546,
+      "sha256": "2379ecd6f5fabd28bc96580ea5853c345f5d97565e0e8f931a97e25098a5c666"
+    },
+    "Track2Grover/LowerScoreBridge.lean": {
+      "bytes": 3151,
+      "sha256": "0fca9912f366854293ed7105e5112b3d3e9c890aecd8edbcebe0263724847c1b"
+    },
+    "Track2Grover/LowerSeed.lean": {
+      "bytes": 1801,
+      "sha256": "9702aee5f923d2169ffead849945ea42ace5d6f6cde5355f92a592f04703858b"
+    },
+    "Track2Grover/NOTICE": {
+      "bytes": 1262,
+      "sha256": "10b5cc025c6f544c1cf982ff71e596d06ee6a961eb5134359339a6375beb3248"
+    },
+    "Track2Grover/OracleCompression.lean": {
+      "bytes": 4989,
+      "sha256": "e2b1c14b160143e913e84ead888b27dade305e9565375222f586deda31b3a0b8"
+    },
+    "Track2Grover/PhysicalMatrix.lean": {
+      "bytes": 3719,
+      "sha256": "983100056a8bee9f92cf8e7beec836cab4d400ff3cc36025e16cd30259044f11"
+    },
+    "Track2Grover/QueryAngle.lean": {
+      "bytes": 3747,
+      "sha256": "16f751241b60b3da61bcf19bdbf845e628fea29e26113c21ab83b6b95078df82"
+    },
+    "Track2Grover/StopMass.lean": {
+      "bytes": 3002,
+      "sha256": "d20d8f43bc8e8f2a3445956df513290533960f9f17c8e01ce25f24bc661baedb"
+    },
+    "Track2Grover/UniversalFindAny.lean": {
+      "bytes": 930,
+      "sha256": "8cb8d07a4e67af74f04396281750545929b98996f9f950449454cd696a7225f9"
+    },
+    "UPSTREAM.txt": {
+      "bytes": 2054,
+      "sha256": "f1b741a9e1b439337cb652c360108f7624af8aa4cbafa18d347043bd7e254012"
+    },
+    "cells.csv": {
+      "bytes": 18873,
+      "sha256": "ea8e00efa046a84007f00032c4ac2ef374a8d187787055debd3175c6566545e1"
+    },
+    "check.py": {
+      "bytes": 5740,
+      "sha256": "9bb36f364caedeba2fd0a0550542a5819bae7da4fbc4ed77b48e1c88be94c208"
+    },
+    "freeze.py": {
+      "bytes": 1171,
+      "sha256": "c1a7a76f9375b25d9cfc03e7a573ebb8d5f34c96e8e06c0dc05dc63b4bb26898"
+    },
+    "lean-toolchain": {
+      "bytes": 25,
+      "sha256": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    "proof.md": {
+      "bytes": 11713,
+      "sha256": "e3611365dbbc19d5d6d7017902fc85acef033c062b582d00f22e0e137c07b342"
+    },
+    "replay.log": {
+      "bytes": 3779,
+      "sha256": "e4bfdd06825158257c7f6245ad46d3293b0e287560cffdf4cf88651f29d1f408"
+    },
+    "replay.py": {
+      "bytes": 6885,
+      "sha256": "f1049b5d6adc950dc69393e93c86353a5f0a8133be1578d71847b8e7f193785d"
+    }
+  }
+}

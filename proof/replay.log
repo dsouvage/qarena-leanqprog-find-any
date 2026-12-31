@@ -1,0 +1,83 @@
+Rational margin at pi upper bound: 22166836173763/40000000000000000000
+Proved minimum and published numerator after upward rounding: 818310
+Manifest covers 121 distinct ranked cells and 121 distinct DeepMind entries.
+Extracted fixed definitions, including groverGrid, without any challenge holes.
+   0.0s QuantumComputation.Maths.Matrix
+   3.0s QuantumComputation.Maths.LinearAlgebra
+   4.6s QuantumComputation.Registers.Basic
+   5.7s QuantumComputation.Maths.Basis
+   6.4s QuantumComputation.Registers.Basis
+   7.0s QuantumComputation.Registers.Embed
+   8.5s QuantumComputation.Maths.OmegaCompletePartialOrder
+   9.1s QuantumComputation.Maths.PartialDensityOperator
+  10.6s QuantumComputation.Maths.Tsum
+  12.2s QuantumComputation.QuantumHoareLogic.CQState
+  14.2s QuantumComputation.QuantumHoareLogic.QMonad
+  15.3s QuantumComputation.QuantumHoareLogic.Store
+  15.6s QuantumComputation.QuantumHoareLogic.Semantics
+  17.2s QuantumComputation.QuantumHoareLogic.Syntax
+  18.6s QuantumComputation.QuantumHoareLogic.ResourceCounting
+  19.6s QuantumComputation.QuantumHoareLogic.ResourceCounting.CostBounds
+  20.7s QuantumComputation.Circuits.Gates
+  22.4s QuantumComputation.Circuits.Basic
+  23.6s QuantumComputation.Circuits.Combinators
+  24.8s QuantumComputation.Maths.Observable
+  26.1s QuantumComputation.Primitives.Measure
+  27.3s QuantumComputation.Registers.Measurement
+  28.3s QuantumComputation.Circuits.DynamicCircuit
+  29.6s QuantumComputation.QuantumHoareLogic.CQAssertion
+  30.8s QuantumComputation.QuantumHoareLogic.Expectation
+  32.7s QuantumComputation.QuantumHoareLogic.WP
+  35.2s QuantumComputationSpecs.Algorithms.Grover
+  36.1s QuantumComputation.QuantumHoareLogic.ResourceCounting.PowerLawCost
+  37.0s QuantumComputation.Maths.Trigonometry
+  38.6s QuantumComputation.QuantumHoareLogic.ResourceCounting.Lossless
+  39.5s QuantumComputation.QuantumHoareLogic.ResourceCounting.Loops
+  41.0s QuantumComputation.Primitives.Hadamard
+  42.7s Track2Grover.Any.Defs
+  43.9s Track2Grover.Any.OddParityBridge
+  46.4s Track2Grover.StopMass
+  47.7s Track2Grover.OracleCompression
+  50.0s Track2Grover.PhysicalMatrix
+  51.9s Track2Grover.QueryAngle
+  53.5s Track2Grover.LowerAnalysis
+  55.1s Track2Grover.LowerPotential
+  57.9s Track2Grover.CoupledHistory
+  60.0s Track2Grover.CoupledLabels
+  62.2s Track2Grover.LowerOutputAverage
+  63.8s Track2Grover.CoupledActions
+  66.6s Track2Grover.CoupledOracle
+  68.4s Track2Grover.FirstQuery
+  70.0s Track2Grover.FiniteReduction
+  71.6s Track2Grover.LowerPath
+  73.2s Track2Grover.CoupledPathBridge
+  76.5s Track2Grover.LowerQueryCost
+  77.9s Track2Grover.LowerAccounts
+  79.9s Track2Grover.LowerSeed
+  81.5s Track2Grover.CoupledLimit
+  83.6s Track2Grover.DenseFindAny
+  86.0s Track2Grover.LowerPathEffects
+  89.5s Track2Grover.LowerBorn
+  91.3s Track2Grover.LowerScoreBridge
+  92.9s Track2Grover.UniversalFindAny
+  94.7s Certified
+'Track2Grover.Universal.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Track2Grover.Lower.tendsto_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankedFindAny.lowest_possible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RankedFindAny.upper_units' depends on axioms: [propext, Classical.choice, Quot.sound]
+  96.2s Potential
+  98.0s Amortize
+  99.7s Frontier
+ 101.2s Score
+ 102.7s Large
+ 103.9s Average
+ 105.2s Bridge
+leanexport SHA-256 47c9c779057725a8fa1584199e0607efb3f6dc4ecc48f00f119c2bad144a16d8
+Checked 48533 declarations with no errors
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+con-ron: accepted 46560 declarations (--verified)
+PASS 66 modules in 166.3s
